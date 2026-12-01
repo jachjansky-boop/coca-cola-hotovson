@@ -115,6 +115,21 @@ header .author div p:nth-child(2) {
     --left: 500px;
 }
 
+.stick {
+    position: absolute;
+    right: 6vw;
+    bottom: 40px;
+    height: min(70vh, 640px);
+    z-index: 1;
+    pointer-events: none;
+    filter: drop-shadow(0 20px 20px #0004);
+    transition: 0.7s;
+}
+
+.banner:has(.product:hover) .stick {
+    transform: translateY(30px);
+}
+
 .rock {
     position: absolute;
     inset: 0 0 0 0;
@@ -140,6 +155,13 @@ header .author div p:nth-child(2) {
 
     .soda {
         width: 400px;
+    }
+}
+
+@media screen and (max-width: 1023px) {
+    .stick {
+        height: 45vh;
+        right: 2vw;
     }
 }
 
